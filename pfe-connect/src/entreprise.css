@@ -1,0 +1,89 @@
+.entreprise-card {
+  background: #fffcf7;
+  border: 1px solid #e5dfd5;
+  border-radius: 25px;
+  padding: 25px;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.entreprise-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.entreprise-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.entreprise-logo {
+  width: 60px;
+  height: 60px;
+  background: #e8dfd2;
+  color: #987452;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.favori {
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #756b5e;
+}
+
+.entreprise-card h2 {
+  font-size: 22px;
+  margin: 20px 0 12px;
+}
+
+.domaine {
+  background: #eee8df;
+  color: #75624b;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+}
+
+.ville {
+  color: #777;
+  font-size: 14px;
+}
+
+.details-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 15px;
+  background: #292b26;
+  color: white;
+  cursor: pointer;
+  margin-top: auto;
+  transition: 0.3s;
+}
+
+.details-btn:hover {
+  background: #987452;
+}
+.favori.selected {
+  color: #e05252;
+}
+
+.favori:hover {
+  color: #e05252;
+  transform: scale(1.15);
+}
+
+.favori {
+  transition: 0.2s;
+}

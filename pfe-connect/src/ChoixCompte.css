@@ -1,0 +1,83 @@
+.choix-page {
+  min-height: 90vh;
+  background: #f2eee7;
+  border-radius: 30px;
+  margin: 20px;
+  padding: 50px 30px;
+  text-align: center;
+  color: #292b26;
+  box-sizing: border-box;
+}
+
+.choix-logo {
+  display: block;
+  font-size: 25px;
+  font-weight: bold;
+  color: #292b26;
+  text-decoration: none;
+  margin-bottom: 50px;
+}
+
+.choix-page h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 500;
+}
+
+.choix-page p {
+  color: #756b5e;
+  line-height: 1.7;
+}
+
+.choix-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 850px;
+  margin: 40px auto;
+}
+
+.choix-card {
+  background: #fffcf7;
+  padding: 40px 25px;
+  border-radius: 30px;
+  border: 1px solid #ded6ca;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.choix-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.choix-icon {
+  background: #e8dfd2;
+  color: #987452;
+  width: 85px;
+  height: 85px;
+  border-radius: 25px;
+  display: grid;
+  place-items: center;
+}
+
+.choix-btn {
+  display: block;
+  background: #292b26;
+  color: white;
+  padding: 16px 25px;
+  border-radius: 15px;
+  text-decoration: none;
+  margin-top: auto;
+}
+
+.choix-btn:hover {
+  background: #987452;
+}
+
+@media (max-width: 700px) {
+  .choix-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,142 @@
+.auth-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fffcf7;
+  border-radius: 30px;
+  overflow: hidden;
+  min-height: 90vh;
+  margin: 20px;
+}
+
+.auth-form {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #292b26;
+}
+
+.auth-logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #292b26;
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+
+.auth-form h1 {
+  font-size: 45px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.auth-form p {
+  color: #756b5e;
+  line-height: 1.6;
+}
+
+.auth-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.auth-form label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.auth-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #ded6ca;
+  border-radius: 15px;
+  padding: 0 15px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ded6ca;
+  border-radius: 15px;
+  background: transparent;
+  box-sizing: border-box;
+  outline: none;
+  color: #292b26;
+}
+
+.auth-input input {
+  border: none;
+}
+
+.auth-btn {
+  padding: 17px;
+  background: #292b26;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+.auth-btn:hover {
+  background: #987452;
+}
+
+.auth-form a {
+  color: #987452;
+}
+
+.auth-image {
+  background:
+    linear-gradient(transparent, rgba(0,0,0,0.55)),
+    url("./assets/background.png");
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 40px;
+}
+
+.auth-image h2 {
+  font-size: 40px;
+  color: white;
+  font-weight: 400;
+}
+
+@media (max-width: 800px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-image {
+    display: none;
+  }
+
+  .auth-form {
+    padding: 30px;
+  }
+}
+.auth-error {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.auth-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}

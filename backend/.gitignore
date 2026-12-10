@@ -1,0 +1,6 @@
+.env
+.venv/
+.venv-stagi/
+__pycache__/
+*.db
+*.sqlite3

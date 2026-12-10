@@ -1,0 +1,18 @@
+# Local configuration and data
+backend/.env
+backend/.venv*/
+backend/__pycache__/
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Frontend dependencies and build output
+pfe-connect/node_modules/
+pfe-connect/dist/
+pfe-connect/.env.local
+
+# Python and operating system artifacts
+**/__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
